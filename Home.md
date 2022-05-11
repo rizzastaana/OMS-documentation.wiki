@@ -107,13 +107,13 @@ In Okta, there are four user groups, with the user group definition based on the
 
 |**Feature**   |**Permission Type**   |**Description**           |**OrgAdmin** |**CustomerAdmin** |**OrgViewer** |**CustomerViewer** |
 |--------------|----------------------|--------------------------|-------------|------------------|--------------|-------------------|
-|Dashboard     |Read                  |Able to view Dashboard    |      X       |         x         |       x       |         x          |     
-|Orders        |Read                  |Able to view orders only (No Order placement or editing of information in an existing order)  |     x        |         x         |        x      |          x         |  
-|Orders        |Write                 |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
+|Dashboard     |Read                  |Able to view Dashboard    |      X       |         X         |       X       |         X          |     
+|Orders        |Read                  |Able to view orders only (No Order placement or editing of information in an existing order)  |     X        |         X         |        X      |          X         |  
+|              |Write                 |Able to view Orders and Edit Order information, Able to create new Orders (Order Placement)                   |       X      |         X         |        0      |          0         |
+|Jobs          |Read                  |Able to view Jobs only           |      X       |         X         |      X        |         X          |
+|              |Write                      |Able to view and edit job information (e.g. due dates)                   |       X      |       X           |       0       |          0         |
+|Pending Assets        |Read                      |Able to view tasks awaiting assets, task information, and Notes only|      X       |     X             |       X       |          X         |
+|              |Write                      |Able to view and edit Tasks awaiting assets (e.g. Assign Tasks, move statuses, add Notes)                   |       X      |          X        |      X        |          X         |
 |Orders        |                      |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
