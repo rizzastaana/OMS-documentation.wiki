@@ -55,6 +55,52 @@ The OMS platform is comprised of five (5) main user interfaces:
 
 **Review Task** – Tasks that require video QC screening before it can be edited or delivered.
 
-
+**Edit Tasks** – Tasks that require editing of a master source asset in Adobe Premiere. 
     
+**Processing Exceptions** – Tasks that have incurred an error in the workflow and requires action by a user. 
 
+5. File Manager is a user-friendly interface for users to manage content files without needing to gain access to direct storage (e.g. Amazon Web Services (AWS) S3 bucket). 
+
+## Dashboard basics
+
+The OMS Dashboard provides users an at-a-glance view of all orders and deliveries by Month. Users can view order and delivery performance, click into actionable items for orders in specific states, and download daily and weekly reports. 
+
+Upon initial login to the OMS, the Month filter dropdown will default on “All Months”. To change this to a specific month, click on the dropdown arrow and select the month you would like to view Dashboard data for. 
+
+In this example, the “March 2022” filter is selected. Note that counts will then shift and update in real-time. User is now viewing order statuses and deliveries for the March 2022 month: 
+
+**Order Status Cards** 
+
+The status card indicators at the top of the Dashboard allow users to view orders by the following statuses: 
+
+* Awaiting Assets: Orders requests that are awaiting assets 
+* Ready: Orders ready for processing 
+* Processing: Orders processing in progress 
+* Delivering: Orders in a ready for delivery or delivering state 
+* Delivered: Completed jobs 
+
+To view all orders for a specific state, click on the associated status card. Note that all orders are derived and aggregated from BeBanjo statuses. Refer to the BeBanjo developer documentation for more information about third-party app integrations. 
+
+**Open Jobs Status** 
+
+The Open Jobs Status provides users with a visualization of orders in the various states. Hovering over a state in the pie chart will display the percentage of orders in that state.  
+
+In this example, we hover over the Awaiting Assets state to view that 46.9% of jobs are missing asset components to be worked on. 
+
+**On-Time Delivery** 
+
+The On-Time Delivery graph displays a comparison of deliveries over the past 6 months. In the image below, the comparison of on-time delivery is between the months of March and April 2022. 
+
+**Media Delivery** 
+
+The Media Delivery module is available when a Month is selected. It displays the percentage of the total media that has been delivered for the selected Month. It also displays the percentage delivered. 
+
+In the example below, 13% of the media has been delivered so far, with 13% of the deliveries delivered on time.
+
+# Roles and Permissions
+
+OMS Roles and Permissions can be configured in Okta by a super administrator or an LADB user who has Okta OrgAdmin group permissions.  
+
+Roles and Permissions help you manage Okta user groups, including their access to specific database of titles according to their Customer Profile type.  
+
+In Okta, there are four user groups, with the user group definition based on the permission types on each OMS feature:  
