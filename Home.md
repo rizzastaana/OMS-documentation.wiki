@@ -114,8 +114,8 @@ In Okta, there are four user groups, with the user group definition based on the
 |              |Write                      |Able to view and edit job information (e.g. due dates)                   |       X      |       X           |       0       |          0         |
 |Pending Assets        |Read                      |Able to view tasks awaiting assets, task information, and Notes only|      X       |     X             |       X       |          X         |
 |              |Write                      |Able to view and edit Tasks awaiting assets (e.g. Assign Tasks, move statuses, add Notes)                   |       X      |          X        |      X        |          X         |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
+|Review Tasks        |Read                      |Able to view Tasks, task information, and Notes only                   |      X       |     X             |       X       |          X         |
+|              |Write                      |Able to view and edit Tasks (e.g Assign Tasks, move statuses, add Notes)                  |       X      |        X          |       X       |         X          |
 |Orders        |                      |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
