@@ -107,8 +107,8 @@ In Okta, there are four user groups, with the user group definition based on the
 
 |**Feature**   |**Permission Type**   |**Description**           |**OrgAdmin** |**CustomerAdmin** |**OrgViewer** |**CustomerViewer** |
 |--------------|----------------------|--------------------------|-------------|------------------|--------------|-------------------|
-|Dashboard     |Read                  |Able to view Dashboard    |             |                  |              |                   |     
-|Orders        |Read                  |Able to view orders only, (No Order placement or editing of information in an existing order)  |             |                  |              |                   |  
+|Dashboard     |Read                  |Able to view Dashboard    |      X       |         x         |       x       |         x          |     
+|Orders        |Read                  |Able to view orders only, (No Order placement or editing of information in an existing order)  |     x        |         x         |        x      |          x         |  
 |Orders        |Write                 |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
