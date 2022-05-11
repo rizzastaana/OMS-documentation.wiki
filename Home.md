@@ -105,11 +105,11 @@ Roles and Permissions help you manage Okta user groups, including their access t
 
 In Okta, there are four user groups, with the user group definition based on the permission types on each OMS feature:  
 
-|**Feature**   |**Permission Type**   |**Description**   |**OrgAdmin** |**CustomerAdmin** |**OrgViewer** |**CustomerViewer** |
-|--------------|----------------------|------------------|-------------|------------------|--------------|-------------------|
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |  
-|Orders        |                      |                  |             |                  |              |                   |
+|**Feature**   |**Permission Type**   |**Description**           |**OrgAdmin** |**CustomerAdmin** |**OrgViewer** |**CustomerViewer** |
+|--------------|----------------------|--------------------------|-------------|------------------|--------------|-------------------|
+|Dashboard     |Read                  |Able to view Dashboard    |             |                  |              |                   |     
+|Orders        |Read                  |Able to view orders only, (No Order placement or editing of information in an existing order)  |             |                  |              |                   |  
+|Orders        |Write                 |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
 |Orders        |                      |                  |             |                  |              |                   |
