@@ -116,9 +116,10 @@ In Okta, there are four user groups, with the user group definition based on the
 |              |Write                      |Able to view and edit Tasks awaiting assets (e.g. Assign Tasks, move statuses, add Notes)                   |       X      |          X        |      X        |          X         |
 |Review Tasks        |Read                      |Able to view Tasks, task information, and Notes only                   |      X       |     X             |       X       |          X         |
 |              |Write                      |Able to view and edit Tasks (e.g Assign Tasks, move statuses, add Notes)                  |       X      |        X          |       X       |         X          |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
-|Orders        |                      |                  |             |                  |              |                   |
+|Edit Tasks        |Read                      |Able to view Tasks, task information, and Notes only                   |       X      |       X           |       X       |        X           |
+|                  |Write                      |Able to view and edit Tasks (e.g Assign Tasks, move statuses, add Notes)|      X       |     X             |      X        |         X          |
+|Processing Exceptions        |Read                      |Able to view Tasks in Review status due to Task Failed |      X       |       X           |       X       |         X          |
+|File Manager        |Read                      |Able to browse File Manager and view transfer queue only|     X        |           0       |       X       |         0          |
+|       |Write                      |Able to browse, copy, and move files; Able to create new folders; Able to view the transfer queue                  |      X       |          0        |        X      |        0           |
+|Profiles        |Read                      |Able to view Profiles only                   |      X       |         X         |         X     |          X         |
+|                |Write                      |Able to view, edit, and create new profiles                   |       X      |       0           |       0       |          0         |
