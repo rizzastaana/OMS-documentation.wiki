@@ -104,3 +104,21 @@ OMS Roles and Permissions can be configured in Okta by a super administrator or 
 Roles and Permissions help you manage Okta user groups, including their access to specific database of titles according to their Customer Profile type.  
 
 In Okta, there are four user groups, with the user group definition based on the permission types on each OMS feature:  
+
+|**Feature**   |**Permission Type**   |**Description**   |**OrgAdmin** |**CustomerAdmin** |**OrgViewer** |**CustomerViewer** |
+|--------------|----------------------|------------------|-------------|------------------|--------------|-------------------|
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |  
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
+|Orders        |                      |                  |             |                  |              |                   |
